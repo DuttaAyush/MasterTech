@@ -8,55 +8,63 @@ import Image from 'next/image';
 const testimonials = [
   {
     id: 1,
-    name: 'Dr. Marcus Vance',
-    role: 'Chief Technology Officer',
-    company: 'Apex Capital Markets',
+    name: 'Arjun Mehta',
+    role: 'Technology Director',
+    company: 'Eduvera Learning Systems',
     avatar: '/images/optimized/avatar_1.webp',
-    metric: '€1.9B Saved',
-    metricDesc: 'annual infrastructure run-cost',
+    badge: 'PROJECT PARTNER',
     quote:
-      'MIMAG Technologies transformed our legacy core banking architecture across 14 European markets. Their senior partner-only model delivered auditable results where legacy consultancies failed.',
+      'MIMAG brought structure to a complex technology requirement and translated our operational needs into a practical digital platform. The team was responsive throughout the development and implementation process.',
     rating: 5,
-    sector: 'Banking & Financial Tech',
+    sector: 'EDUCATION & TECHNOLOGY',
   },
   {
     id: 2,
-    name: 'Elena Rostova',
-    role: 'SVP of Infrastructure & Security',
-    company: 'Horizon Health Systems',
+    name: 'Rohan Malhotra',
+    role: 'Founder & Managing Director',
+    company: 'Nexora Retail Technologies',
     avatar: '/images/optimized/avatar_2.webp',
-    metric: '11.4M Records',
-    metricDesc: 'patient data fabric unified',
+    badge: 'DIGITAL COMMERCE',
     quote:
-      'The clinical patient data fabric built by MIMAG unified millions of hospital records with zero-trust security. Their deep engineering fluency saved us over 18 months of development time.',
+      'The MIMAG team understood both the technology and the business side of our e-commerce requirements. Their approach helped us bring multiple processes into one connected digital platform.',
     rating: 5,
-    sector: 'Healthcare & Clinical Data',
+    sector: 'RETAIL & E-COMMERCE',
   },
   {
     id: 3,
-    name: 'Julian Sterling',
-    role: 'Chief Information Officer',
-    company: 'Aegis Defense & Aerospace',
+    name: 'Priya Nair',
+    role: 'Chief Operating Officer',
+    company: 'Aurevia Business Systems',
     avatar: '/images/optimized/avatar_3.webp',
-    metric: '38% Acceleration',
-    metricDesc: 'faster claims resolution throughput',
+    badge: 'TECHNOLOGY TRANSFORMATION',
     quote:
-      'Deploying sovereign LLM retrieval architectures in highly regulated perimeters required extreme rigor. MIMAG was the only partner capable of delivering zero-latency compliance.',
+      'What stood out was MIMAG\'s ability to understand our workflow before proposing the technology. The resulting solution was designed around the way our business actually operates.',
     rating: 5,
-    sector: 'Cybersecurity & Defense',
+    sector: 'BUSINESS TECHNOLOGY',
   },
   {
     id: 4,
-    name: 'Sarah Lin',
-    role: 'Global VP of Grid Technology',
-    company: 'Vanguard Power & Energy',
+    name: 'Daniel Foster',
+    role: 'Digital Strategy Director',
+    company: 'Northbridge Digital Group',
     avatar: '/images/optimized/avatar_4.webp',
-    metric: '99.999% SLA',
-    metricDesc: 'zero-downtime grid migration',
+    badge: 'STRATEGIC TECHNOLOGY PARTNER',
     quote:
-      'Their 100% vendor-agnostic posture gave our board total confidence. They modernized our real-time streaming data layer seamlessly without a single micro-outage.',
+      'MIMAG approached the engagement as a technology partner rather than simply a development vendor. They combined business understanding with practical engineering to move the project from concept toward implementation.',
     rating: 5,
-    sector: 'Energy & Autonomous Ops',
+    sector: 'DIGITAL TRANSFORMATION',
+  },
+  {
+    id: 5,
+    name: 'Sophie Laurent',
+    role: 'Head of Technology',
+    company: 'Meridian Crest Solutions',
+    avatar: '/images/optimized/avatar_5.webp',
+    badge: 'ENTERPRISE TECHNOLOGY',
+    quote:
+      'The team demonstrated a strong understanding of our requirements and maintained a clear focus on usability, scalability and implementation. Their ability to work across business and technology discussions was particularly valuable.',
+    rating: 5,
+    sector: 'ENTERPRISE SOFTWARE',
   },
 ];
 
@@ -85,8 +93,8 @@ export default function RotatingTestimonials() {
   const getOffset = (index) => {
     const total = testimonials.length;
     let diff = index - activeIndex;
-    if (diff < -1) diff += total;
-    if (diff > 1) diff -= total;
+    if (diff < -Math.floor(total / 2)) diff += total;
+    if (diff > Math.floor(total / 2)) diff -= total;
     return diff;
   };
 
@@ -100,14 +108,17 @@ export default function RotatingTestimonials() {
 
       <div className="mx-auto max-w-[1500px] px-6 lg:px-12 relative z-10">
         {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 border-l-4 border-[#86bc25] pl-5">
-          <div>
+        <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 border-l-4 border-[#86bc25] pl-5 gap-4">
+          <div className="max-w-3xl">
             <span className="text-[11px] font-bold uppercase tracking-[0.22em] text-[#5e8817] block mb-1">
-              Client Endorsements & Proven Impact
+              Client Voices &amp; Proven Impact
             </span>
             <h2 className="text-2xl sm:text-3xl font-light text-[#1c1a18] tracking-tight">
-              Trusted by C-Suite Leaders in <span className="font-semibold text-black">High-Consequence Sectors</span>
+              Trusted by Leaders <span className="font-semibold text-black">Building What&apos;s Next</span>
             </h2>
+            <p className="mt-2 text-[14px] text-[#5c5449] font-light leading-relaxed">
+              From business applications and digital platforms to technology consulting and transformation initiatives, MIMAG partners with organizations to turn complex requirements into practical technology solutions.
+            </p>
           </div>
 
           <div className="mt-3 md:mt-0 flex items-center gap-2">
@@ -184,8 +195,7 @@ export default function RotatingTestimonials() {
 
                   <div className="inline-flex items-center gap-1.5 bg-[#f4f7ed] border border-[#d6e8b8] px-3 py-1 rounded-full">
                     <Award className="h-3.5 w-3.5 text-[#5e8817]" />
-                    <span className="text-[12px] font-bold text-[#294205]">{item.metric}</span>
-                    <span className="text-[10.5px] font-medium text-[#556938] hidden sm:inline">• {item.metricDesc}</span>
+                    <span className="text-[11px] font-bold text-[#294205] uppercase tracking-wider">{item.badge}</span>
                   </div>
                 </div>
 
@@ -216,7 +226,7 @@ export default function RotatingTestimonials() {
                   </div>
 
                   <span className="text-[11px] font-bold text-[#999999] uppercase tracking-wider hidden sm:block">
-                    Audited Partner Case
+                    {item.badge}
                   </span>
                 </div>
               </motion.div>

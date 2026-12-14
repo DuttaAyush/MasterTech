@@ -71,10 +71,10 @@ export default function Footer() {
             <div className="mt-8">
               <span className="text-[11px] uppercase tracking-[0.18em] text-[#999999] block mb-2">Direct Partner Inquiries</span>
               <a
-                href="mailto:partners@mimag.tech"
+                href="mailto:info@mimagtech.com"
                 className="text-[15px] font-normal text-white hover:text-[#86bc25] transition-colors underline underline-offset-4 decoration-[#86bc25]/50"
               >
-                partners@mimag.tech
+                info@mimagtech.com
               </a>
             </div>
           </div>

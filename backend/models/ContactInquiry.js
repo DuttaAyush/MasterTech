@@ -4,7 +4,7 @@ import { getDb } from '../db.js';
 const COLLECTION_NAME = 'contact_inquiries';
 
 export async function createInquiry(data) {
-  const { name, email, company = '', role = '', interest = '', message = '' } = data;
+  const { name, email, company = '', role = '', interest = '', stage = '', message = '' } = data;
 
   if (!name || !email || !message) {
     throw new Error('Missing required fields: name, email, and message are mandatory');
@@ -18,6 +18,7 @@ export async function createInquiry(data) {
     company: company.trim(),
     role: role.trim(),
     interest: interest.trim(),
+    stage: stage.trim(),
     message: message.trim(),
     createdAt: new Date().toISOString(),
     status: 'new',

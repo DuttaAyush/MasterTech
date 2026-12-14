@@ -112,137 +112,141 @@ const consultingVerticals = [
 
 const work = [
   {
-    kicker: 'Global Tier-1 Bank · 24 Month Program',
-    title: 'Core banking architecture modernization across 14 sovereign European markets.',
-    metric: '€1.9B',
-    metricLabel: 'annual run-cost reduction',
+    kicker: 'EDUCATION TECHNOLOGY · ERP SOLUTION',
+    title: 'School Management & Billing ERP',
+    tagline: 'CORE SCHOOL OPERATIONS DIGITIZED',
+    description:
+      'A centralized ERP platform for managing student records, fee collection, billing, receipts, attendance and administrative workflows from one integrated system.',
     href: '/our-work',
   },
   {
-    kicker: 'Fortune 100 Insurer · 18 Month Program',
-    title: 'Enterprise LLM claims validation platform for commercial underwriting.',
-    metric: '38%',
-    metricLabel: 'faster claim resolution',
+    kicker: 'HUMAN RESOURCES · BUSINESS SOFTWARE',
+    title: 'Employee Management System',
+    tagline: 'WORKFORCE OPERATIONS CENTRALIZED',
+    description:
+      'A comprehensive employee management platform covering employee records, attendance, leave management, departments, documentation, workflows and HR reporting.',
     href: '/our-work',
   },
   {
-    kicker: 'National Health System · 220 Hospitals',
-    title: 'Clinical patient data fabric and diagnostic record interoperability network.',
-    metric: '11.4M',
-    metricLabel: 'patient records unified',
+    kicker: 'RETAIL & E-COMMERCE · DIGITAL COMMERCE',
+    title: 'E-Commerce Platform',
+    tagline: 'END-TO-END DIGITAL COMMERCE',
+    description:
+      'A scalable online commerce platform connecting product management, customer accounts, shopping cart, payments, orders, inventory and business analytics.',
     href: '/our-work',
   },
   {
-    kicker: 'Logistics Operator · 500+ Hubs',
-    title: 'Autonomous AI dispatch and supply chain route optimization telemetry.',
-    metric: '99.9%',
-    metricLabel: 'on-time dispatch accuracy',
+    kicker: 'SME & ENTERPRISE · BUSINESS AUTOMATION',
+    title: 'Custom Business ERP',
+    tagline: 'BUSINESS PROCESSES, CONNECTED',
+    description:
+      'A tailored ERP solution integrating customer management, sales, purchases, inventory, invoicing, employee workflows and management reporting into a unified platform.',
     href: '/our-work',
   },
 ];
 
-const insights = [
+const researchIntelligence = [
   {
-    tag: 'Technical Whitepaper · PDF',
-    title: 'Regulatory-Grade AI & Sovereign LLM Deployments in Global Banking',
-    read: '48 Page Architecture Blueprint',
-    href: '/reports',
+    title: 'Industry Intelligence',
+    description:
+      'Comprehensive research covering market trends, competitor landscapes, emerging technologies, customer behaviour and sector opportunities to support strategic business decisions.',
   },
   {
-    tag: 'Editorial Point of View',
-    title: 'The Next Enterprise AI Stack: What CIOs Must Architect for in 2026',
-    read: '12 min read · Dr. Aris Thorne',
-    href: '/blogs',
+    title: 'Competitive Analysis',
+    description:
+      'Detailed competitor benchmarking, pricing studies, product positioning and market comparison frameworks that help organizations strengthen their market presence.',
   },
   {
-    tag: 'Field Research Briefing',
-    title: 'Why Autonomous Platform Teams Outperform Legacy PMO Models at Scale',
-    read: '7 min read · Transformation Series',
-    href: '/blogs',
+    title: 'Consumer & Customer Insights',
+    description:
+      'Research methodologies designed to understand customer needs, preferences, buying patterns and user experiences for better products and services.',
   },
   {
-    tag: 'Architecture Standard · PDF',
-    title: 'Zero-Trust Microservices & Cryptographic API Perimeters at Hyperscale',
-    read: '32 Page Engineering Standard',
-    href: '/reports',
+    title: 'Data-Driven Strategy',
+    description:
+      'Transforming research findings into actionable recommendations through analytics, reports, market sizing, opportunity assessment and growth planning.',
   },
 ];
 
 const industriesData = [
   {
-    title: 'Banking & Capital Markets',
+    title: 'Banking & Financial Services',
     image: '/images/optimized/bfsi_banking.webp',
     href: '/industries/bfsi',
-    label: 'Financial Infra',
-    description: 'Core banking modernization, real-time ledger orchestration, and audited financial latency optimization across global jurisdictions.',
-    stats: '€1.9B Infra Savings Delivered',
+    label: 'FINANCIAL SERVICES',
+    description: 'Digital solutions for banking, financial institutions, fintech and wealth businesses—from customer platforms and workflow automation to data-driven decision systems.',
+    stats: 'DIGITAL FINANCE & BUSINESS AUTOMATION',
   },
   {
-    title: 'Cyber AI & Defense Systems',
-    image: '/images/optimized/hero_defense_tech.webp',
-    href: '/industries/cybersecurity-defense',
-    label: 'National Security',
-    description: 'Zero-trust perimeter security, sovereign LLM air-gapped deployments, and automated SOC threat analysis for critical defense networks.',
-    stats: 'Zero-Trust Audited',
-  },
-  {
-    title: 'Cloud & Autonomous Ops',
-    image: '/images/optimized/cloud_autonomous.webp',
-    href: '/industries/cloud-infrastructure',
-    label: 'Autonomous Systems',
-    description: 'Self-healing platform engineering, multi-cloud FinOps governance, and automated Kubernetes control planes for mission-critical apps.',
-    stats: '99.999% Operational Uptime',
-  },
-  {
-    title: 'Energy Transition & Grid AI',
-    image: '/images/optimized/energy_grid.webp',
-    href: '/industries/energy-smart-grid',
-    label: 'Grid Resiliency',
-    description: 'Real-time telemetry streaming, smart-grid load forecasting ML models, and regulatory compliance for power & utility providers.',
-    stats: 'Sub-10ms Streaming Latency',
-  },
-  {
-    title: 'Healthcare Interoperability',
+    title: 'Healthcare & Life Sciences',
     image: '/images/optimized/healthcare_interop.webp',
     href: '/industries/healthcare-life-sciences',
-    label: 'Clinical Fabrics',
-    description: 'FHIR diagnostic record interoperability, secure patient data fabrics, and HIPAA-compliant clinical predictive analytics.',
-    stats: '11.4M Unified Patient Records',
+    label: 'HEALTHCARE TECHNOLOGY',
+    description: 'Technology solutions that help healthcare organizations streamline operations, manage information and deliver more connected digital experiences.',
+    stats: 'CONNECTED HEALTHCARE OPERATIONS',
   },
   {
-    title: 'Retail & Digital Supply Chain',
-    image: '/images/optimized/logistics_supply.webp',
+    title: 'Retail & E-Commerce',
+    image: '/images/optimized/retail_commerce.webp',
     href: '/industries/retail-commerce',
-    label: 'Omnichannel Logistics',
-    description: 'AI-driven demand forecasting, real-time inventory tracking, and high-throughput transaction processing for enterprise retail.',
-    stats: '3x Inventory Velocity',
+    label: 'DIGITAL COMMERCE',
+    description: 'End-to-end digital solutions spanning e-commerce platforms, customer experiences, inventory, payments, order management and business analytics.',
+    stats: 'OMNICHANNEL COMMERCE SOLUTIONS',
+  },
+  {
+    title: 'Manufacturing & Industrial',
+    image: '/images/optimized/logistics_supply.webp',
+    href: '/industries/manufacturing-industrial',
+    label: 'INDUSTRIAL TECHNOLOGY',
+    description: 'Digital systems designed to improve operational visibility, process efficiency, inventory management, supply-chain coordination and business intelligence.',
+    stats: 'SMART OPERATIONS & AUTOMATION',
+  },
+  {
+    title: 'Hospitality & Travel',
+    image: '/images/optimized/cloud_autonomous.webp',
+    href: '/industries/hospitality-travel',
+    label: 'HOSPITALITY TECHNOLOGY',
+    description: 'Technology solutions for hotels, resorts, travel businesses and hospitality operators focused on operational efficiency and seamless customer experiences.',
+    stats: 'DIGITAL HOSPITALITY EXPERIENCES',
+  },
+  {
+    title: 'Education & EdTech',
+    image: '/images/optimized/ai_solutions.webp',
+    href: '/industries/education-edtech',
+    label: 'EDUCATION TECHNOLOGY',
+    description: 'Digital platforms for schools, institutions and education businesses covering administration, student management, payments, learning and operational workflows.',
+    stats: 'DIGITAL EDUCATION ECOSYSTEMS',
   },
 ];
 
 const whyChooseUsData = [
   {
     icon: Users,
-    title: 'Senior Practitioners Only',
-    desc: 'Every engagement is architected and executed exclusively by senior practice partners. Zero junior pass-throughs or layered consultancy bloat.',
-    highlight: '100% Senior Directed',
+    title: 'Technology Built Around Your Business',
+    desc: 'We begin with your business objectives, workflows and challenges—not just a technology stack. Our solutions are designed around the way your organization actually operates.',
+    highlight: 'BUSINESS-LED TECHNOLOGY',
+    footerLabel: 'BUSINESS-FIRST APPROACH',
   },
   {
     icon: Lock,
-    title: 'Fiercely Independent Counsel',
-    desc: 'We remain completely vendor-neutral across AWS, Azure, and GCP. Our architectural guidance prioritizes sole corporate resilience and cost efficiency.',
-    highlight: 'Zero Vendor Lock-in',
+    title: 'Vendor-Neutral Consulting',
+    desc: 'Our recommendations are guided by business requirements, technical suitability and long-term value. We help organizations evaluate technologies and solutions based on what fits their needs.',
+    highlight: 'INDEPENDENT & OBJECTIVE',
+    footerLabel: 'INDEPENDENT ADVISORY',
   },
   {
     icon: Target,
-    title: 'Audited Financial SLAs',
-    desc: 'Our delivery milestones are directly tied to audited revenue, infrastructure cost reductions, and verifiable latency metrics agreed upon upfront.',
-    highlight: 'Revenue-Linked Metrics',
+    title: 'Strategy That Becomes Execution',
+    desc: 'From technology strategy and architecture to software development and implementation, MIMAG connects advisory with execution—turning plans into working solutions.',
+    highlight: 'OUTCOME-FOCUSED DELIVERY',
+    footerLabel: 'STRATEGY + EXECUTION',
   },
   {
     icon: ShieldCheck,
-    title: 'Strategy Through Code',
-    desc: 'One accountable pod taking full ownership from board-level architectural strategy to hands-on deployment and compliance sign-off.',
-    highlight: 'End-to-End Ownership',
+    title: 'From Concept to Deployment',
+    desc: 'We can support the complete technology lifecycle—from discovery and solution design through development, integration, testing, deployment and ongoing optimization.',
+    highlight: 'END-TO-END OWNERSHIP',
+    footerLabel: 'END-TO-END DELIVERY',
   },
 ];
 
@@ -253,7 +257,8 @@ export default function HomePage() {
     email: '',
     company: '',
     role: '',
-    interest: 'Cloud Modernization',
+    interest: 'IT Consulting & Advisory',
+    stage: 'Exploring Options',
     message: '',
   });
 
@@ -273,30 +278,45 @@ export default function HomePage() {
         body: JSON.stringify(form),
       });
       if (!res.ok) throw new Error('Failed');
-      toast.success('Thank you. A senior practice partner will contact you within 24 hours.');
+      toast.success('Thank you. Our team will review your enquiry and connect with you shortly.');
       setForm({
         name: '',
         email: '',
         company: '',
         role: '',
-        interest: 'Cloud Modernization',
+        interest: 'IT Consulting & Advisory',
+        stage: 'Exploring Options',
         message: '',
       });
     } catch {
-      toast.error('Something went wrong. Please email partners@mimag.tech directly.');
+      toast.error('Something went wrong. Please email info@mimagtech.com directly.');
     } finally {
       setSubmitting(false);
     }
   };
 
   const capabilityOptions = [
+    'IT Consulting & Advisory',
     'Website Development',
     'Mobile App Development',
-    'Software Development',
+    'Custom Software Development',
     'ERP Solutions',
-    'Digital Marketing',
-    'AI Agent Development',
-    'Executive Advisory Inquiry',
+    'CRM Solutions',
+    'IT Infrastructure',
+    'AI & Automation',
+    'Digital Transformation',
+    'Business Consulting',
+    'Branding & Digital Marketing',
+    'Other',
+  ];
+
+  const stageOptions = [
+    'Exploring Options',
+    'Requirement Defined',
+    'Planning Stage',
+    'Ready for Development',
+    'Existing System Enhancement',
+    'Not Yet Decided',
   ];
 
   return (
@@ -437,16 +457,16 @@ export default function HomePage() {
                   </div>
 
                   <div className="border-b border-[#f0e8dc] pb-2 sm:pb-4 mb-2 sm:mb-4">
-                    <span className="block text-2xl sm:text-4xl lg:text-5xl font-black text-[#1c1a18] group-hover:text-[#5e8817] transition-colors tracking-tight leading-tight">
-                      {w.metric}
-                    </span>
-                    <span className="text-[9.5px] sm:text-[11px] font-bold uppercase tracking-wider text-[#6b6257] block mt-0.5">
-                      {w.metricLabel}
+                    <h3 className="text-[15px] sm:text-[20px] font-bold text-[#1c1a18] group-hover:text-[#5e8817] transition-colors tracking-tight leading-snug">
+                      {w.title}
+                    </h3>
+                    <span className="text-[9.5px] sm:text-[11px] font-extrabold uppercase tracking-wider text-[#784813] block mt-1.5">
+                      {w.tagline}
                     </span>
                   </div>
 
-                  <p className="text-[12px] sm:text-[14.5px] font-medium text-[#2d2924] leading-relaxed group-hover:text-black line-clamp-2 sm:line-clamp-3">
-                    {w.title}
+                  <p className="text-[12px] sm:text-[14px] font-normal text-[#4a4338] leading-relaxed group-hover:text-black line-clamp-3 sm:line-clamp-none">
+                    {w.description}
                   </p>
                 </div>
 
@@ -602,38 +622,38 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-      {/* 5. SECTION: DEEP SAPPHIRE-BLUE RESEARCH & WHITEPAPERS */}
+      {/* 5. SECTION: DEEP SAPPHIRE-BLUE MARKET RESEARCH & STRATEGIC ADVISORY */}
       <section className="relative bg-gradient-to-r from-[#07152b] via-[#0c2247] to-[#07152b] text-white py-14 sm:py-20 lg:py-24 border-b border-[#1c3a6b] font-sans overflow-hidden">
         <div className="absolute top-0 right-0 w-96 h-96 bg-[#3b82f6]/10 rounded-full blur-3xl pointer-events-none" />
         <div className="mx-auto max-w-[1500px] px-6 lg:px-12 relative z-10">
           
-          {/* CONSULTING GOVERNANCE MODEL */}
+          {/* MARKET RESEARCH & STRATEGIC ADVISORY (LEFT + RIGHT CARDS) */}
           <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center mb-12 lg:mb-16">
             <div className="lg:col-span-4">
               <span className="text-[11px] font-extrabold uppercase tracking-[0.2em] text-[#86bc25] block mb-1">
-                Consulting Governance Model
+                Market Research &amp; Strategic Advisory
               </span>
               <h2 className="text-2xl sm:text-3xl font-light text-white tracking-tight mb-3 sm:mb-4">
-                A Consultancy Model <span className="font-semibold text-white">Engineered for Results</span>
+                Research-Driven Decisions. <span className="font-semibold text-white">Measured Growth.</span>
               </h2>
               <p className="text-[13.5px] sm:text-[15.5px] text-[#c0d4ec] font-light leading-relaxed mb-4 sm:mb-6">
-                Independent. Senior by design. Totally outcome accountable. We replace bloated legacy consultancy pyramids with small, high-density practitioner pods that ship production cloud architectures.
+                MIMAG combines business intelligence, market research and strategic analysis to help organizations understand industries, identify opportunities and make confident decisions. From competitor studies to customer insights, we convert information into actionable business strategies.
               </p>
               <Link
-                href="/who-we-are"
+                href="/reports"
                 className="inline-flex items-center gap-2 font-bold text-[#86bc25] text-[13.5px] sm:text-[15px] hover:underline"
               >
-                <span>Meet Our Senior Practice Leads</span>
+                <span>Explore Research Services</span>
                 <ArrowUpRight className="h-4 w-4" />
               </Link>
             </div>
 
             <div className="lg:col-span-8 grid grid-cols-2 gap-3 sm:gap-6">
               {[
-                { t: 'Senior Practitioners', d: 'Every program is directed and staffed by partners who personally architect at scale. Zero junior pass-throughs.' },
-                { t: 'Fiercely Independent', d: 'We remain 100% vendor agnostic. Our structural guidance optimizes solely for corporate resilience and cost efficiency.' },
-                { t: 'Audited Outcome SLAs', d: 'Our delivery milestones and governance cadences are explicitly bound to audited technical and financial outcomes.' },
-                { t: 'Boardroom to Code', d: 'One cohesive team taking full ownership through architectural advisory, systems engineering, and production scale.' }
+                { t: 'Market Intelligence', d: 'Industry trends, market sizing, sector analysis and opportunity identification.' },
+                { t: 'Competitive Benchmarking', d: 'Competitor analysis, positioning studies and comparative business insights.' },
+                { t: 'Customer Research', d: 'Consumer behavior, feedback analysis and experience assessment.' },
+                { t: 'Growth Strategy', d: 'Research-backed recommendations for expansion, products and market entry.' }
               ].map((p, idx) => (
                 <div
                   key={idx}
@@ -649,59 +669,50 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* MIMAG Institute Publications Header */}
-          <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 sm:mb-12 pb-4 border-b border-[#1c3969] pt-10 lg:pt-14 border-t border-[#1a3869]/80">
-            <div>
-              <span className="text-[11px] font-extrabold uppercase tracking-[0.22em] text-[#63a3ff] flex items-center gap-2 mb-1">
+          {/* MARKET RESEARCH & STRATEGIC INTELLIGENCE HEADER */}
+          <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 sm:mb-12 pb-6 border-b border-[#1c3969] pt-10 lg:pt-14 border-t border-[#1a3869]/80 gap-6">
+            <div className="max-w-3xl">
+              <span className="text-[11px] font-extrabold uppercase tracking-[0.22em] text-[#63a3ff] flex items-center gap-2 mb-1.5">
                 <Sparkles className="h-3.5 w-3.5 text-[#86bc25]" />
-                MIMAG Institute Publications
+                Market Research &amp; Strategic Intelligence
               </span>
-              <h2 className="text-2xl sm:text-4xl font-light text-white tracking-tight">
-                Architectural Whitepapers & <span className="font-semibold text-[#86bc25]">Market Research</span>
+              <h2 className="text-2xl sm:text-4xl font-light text-white tracking-tight mb-3">
+                Turning Market Insights Into <span className="font-semibold text-[#86bc25]">Business Advantage</span>
               </h2>
+              <p className="text-[13.5px] sm:text-[15px] text-[#c0d4ec] font-light leading-relaxed">
+                We combine market intelligence, industry analysis, customer research and technology assessment to help businesses identify growth opportunities, evaluate markets and make informed strategic decisions. Our research-driven approach enables organizations to reduce uncertainty and accelerate decision-making.
+              </p>
             </div>
-            <div className="flex flex-wrap sm:flex-nowrap items-center gap-2.5 sm:gap-3 mt-4 md:mt-0">
+            <div className="shrink-0">
               <Link
-                href="/blogs"
-                className="inline-flex items-center gap-1.5 text-[12px] sm:text-[14px] font-semibold text-[#c7dbff] hover:text-white transition-colors bg-[#0d2247] sm:bg-transparent px-3 py-1.5 sm:p-0 rounded border border-[#1e3c70] sm:border-none"
+                href="/insights"
+                className="inline-flex items-center gap-2 text-[12px] sm:text-[13.5px] font-bold bg-[#14305c] border border-[#2b569e] text-white px-4 sm:px-5 py-2.5 rounded shadow hover:bg-[#86bc25] hover:text-black hover:border-[#86bc25] transition-all"
               >
-                <BookOpen className="h-3.5 w-3.5 sm:h-4 sm:w-4 text-[#86bc25]" />
-                <span>Executive Articles</span>
-              </Link>
-              <Link
-                href="/reports"
-                className="inline-flex items-center gap-1.5 text-[12px] sm:text-[13.5px] font-bold bg-[#14305c] border border-[#2b569e] text-white px-3.5 sm:px-5 py-1.5 sm:py-2.5 rounded shadow hover:bg-[#86bc25] hover:text-black hover:border-[#86bc25] transition-all"
-              >
-                <Download className="h-3.5 w-3.5 sm:h-4 sm:w-4 text-[#86bc25]" />
-                <span>Whitepaper Library</span>
+                <span>Explore Research Capabilities</span>
+                <ArrowUpRight className="h-4 w-4 text-[#86bc25] group-hover:text-black" />
               </Link>
             </div>
           </div>
 
-          {/* Whitepapers Cards Grid */}
+          {/* Strategic Intelligence Cards Grid */}
           <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-7">
-            {insights.map((p, i) => (
-              <Link
+            {researchIntelligence.map((p, i) => (
+              <div
                 key={i}
-                href={p.href}
                 className="hover-mimag-border group flex flex-col justify-between bg-[#0b1b38]/90 border border-[#1e3c70] rounded-xl p-3.5 sm:p-7 hover:bg-[#0f244a] hover:border-transparent hover:shadow-2xl transition-all duration-300 hover:-translate-y-1.5"
               >
                 <div>
-                  <span className="inline-block text-[9px] sm:text-[10.5px] font-extrabold uppercase tracking-wider bg-[#183563] text-[#aedc5b] px-2 sm:px-3 py-0.5 sm:py-1 rounded border border-[#264c8c] mb-2 sm:mb-4 truncate max-w-full">
-                    {p.tag}
-                  </span>
-                  <h4 className="text-[13.5px] sm:text-[18px] font-semibold text-white leading-snug group-hover:text-[#86bc25] transition-colors mb-3 sm:mb-6 line-clamp-3 sm:line-clamp-none">
-                    {p.title}
-                  </h4>
+                  <div className="flex items-center gap-2 mb-2.5 sm:mb-3.5">
+                    <CheckCircle className="h-4 w-4 sm:h-5 sm:w-5 text-[#86bc25] shrink-0" />
+                    <h4 className="text-[13.5px] sm:text-[18px] font-semibold text-white leading-snug group-hover:text-[#86bc25] transition-colors">
+                      {p.title}
+                    </h4>
+                  </div>
+                  <p className="text-[11.5px] sm:text-[14px] text-[#a1bcdc] font-light leading-relaxed">
+                    {p.description}
+                  </p>
                 </div>
-                <div className="pt-2 sm:pt-4 border-t border-[#1d396b] flex items-center justify-between text-[10.5px] sm:text-[12.5px] text-[#b3cae3] font-medium">
-                  <span className="truncate max-w-[120px] sm:max-w-[170px]">{p.read}</span>
-                  <span className="inline-flex items-center gap-1 text-white font-bold group-hover:text-[#86bc25] transition-colors shrink-0">
-                    <span>{p.href === '/reports' ? 'PDF' : 'Read'}</span>
-                    <ArrowUpRight className="h-3 w-3 sm:h-3.5 sm:w-3.5" />
-                  </span>
-                </div>
-              </Link>
+              </div>
             ))}
           </div>
           
@@ -717,11 +728,11 @@ export default function HomePage() {
                 Vertical Practice Hubs
               </span>
               <h2 className="text-2xl sm:text-4xl font-light text-[#1c1a18] tracking-tight">
-                Industries We <span className="font-semibold text-black">Serve & Architect</span>
+                Industries We <span className="font-semibold text-black">Serve &amp; Transform</span>
               </h2>
             </div>
             <p className="mt-2 md:mt-0 text-[14.5px] text-[#6b6255] max-w-md font-light leading-relaxed hidden sm:block">
-              Tailored reference architectures and compliance frameworks engineered specifically for high-consequence regulated environments.
+              Technology, consulting and digital solutions tailored to the operational realities of diverse industries and business environments.
             </p>
           </div>
 
@@ -789,7 +800,7 @@ export default function HomePage() {
               </h2>
             </div>
             <p className="mt-2 md:mt-0 text-[14.5px] text-[#a9c4e6] max-w-md font-light leading-relaxed hidden sm:block">
-              We replaced traditional, bloated consultancy pyramids with agile practitioner pods delivering audited outcomes.
+              We combine business understanding, technology expertise and accountable delivery to help organizations solve complex problems, modernize operations and build technology that scales.
             </p>
           </div>
 
@@ -818,30 +829,30 @@ export default function HomePage() {
                 </div>
 
                 <div className="pt-2.5 sm:pt-3 border-t border-[#1b3663] flex items-center justify-between text-[10.5px] sm:text-[12.5px] text-[#84a9d4] font-medium">
-                  <span className="truncate max-w-[80%]">Proven Model</span>
+                  <span className="truncate max-w-[85%] text-[10px] sm:text-[11px] font-bold uppercase tracking-wider">{item.footerLabel}</span>
                   <CheckCircle className="h-3.5 w-3.5 sm:h-4 sm:w-4 text-[#86bc25] shrink-0" />
                 </div>
               </div>
             ))}
           </div>
 
-          {/* KEY STATISTICS TICKER BAR - Mobile-first grid-cols-2 expanding to md:grid-cols-4 */}
+          {/* KEY CAPABILITIES TICKER BAR - Mobile-first grid-cols-2 expanding to md:grid-cols-4 */}
           <div className="mt-8 sm:mt-10 grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 bg-[#0c1c38] border border-[#1e3c70] rounded-xl p-5 sm:p-6 text-center shadow-xl">
             <div>
-              <span className="block text-3xl lg:text-4xl font-extrabold text-white">100+</span>
-              <span className="text-[11.5px] font-bold text-[#8caed8] uppercase tracking-wider">Infra Savings</span>
+              <span className="block text-xl sm:text-2xl lg:text-3xl font-extrabold text-white">5+</span>
+              <span className="text-[11px] sm:text-[11.5px] font-bold text-[#8caed8] uppercase tracking-wider">Core Technology Domains</span>
             </div>
             <div>
-              <span className="block text-3xl lg:text-4xl font-extrabold text-[#86bc25]">100%</span>
-              <span className="text-[11.5px] font-bold text-[#8caed8] uppercase tracking-wider">Vendor Agnostic</span>
+              <span className="block text-xl sm:text-2xl lg:text-3xl font-extrabold text-[#86bc25]">6</span>
+              <span className="text-[11px] sm:text-[11.5px] font-bold text-[#8caed8] uppercase tracking-wider">Industries</span>
             </div>
             <div>
-              <span className="block text-3xl lg:text-4xl font-extrabold text-white">24-Hr</span>
-              <span className="text-[11.5px] font-bold text-[#8caed8] uppercase tracking-wider">Partner SLA</span>
+              <span className="block text-xl sm:text-2xl lg:text-3xl font-extrabold text-white">End-to-End</span>
+              <span className="text-[11px] sm:text-[11.5px] font-bold text-[#8caed8] uppercase tracking-wider">Delivery</span>
             </div>
             <div>
-              <span className="block text-3xl lg:text-4xl font-extrabold text-[#86bc25]">0</span>
-              <span className="text-[11.5px] font-bold text-[#8caed8] uppercase tracking-wider">Junior Pass-Throughs</span>
+              <span className="block text-xl sm:text-2xl lg:text-3xl font-extrabold text-[#86bc25]">360°</span>
+              <span className="text-[11px] sm:text-[11.5px] font-bold text-[#8caed8] uppercase tracking-wider">Technology Support</span>
             </div>
           </div>
         </div>
@@ -853,7 +864,7 @@ export default function HomePage() {
       {/* 9. CLIENT TESTIMONIALS WITH ROTATING CARDS */}
       <RotatingTestimonials />
 
-      {/* 9. EXECUTIVE PARTNER BRIEFING & COMPACT CONTACT FORM */}
+      {/* 10. ABOUT MIMAG TECHNOLOGIES & CONSULTATION FORM */}
       <section id="contact-form" className="bg-[#faf7f2] text-[#1c1a18] py-20 border-t border-[#e5dccf] font-sans">
         <div className="mx-auto max-w-[1500px] px-6 lg:px-12">
           <div className="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
@@ -865,49 +876,62 @@ export default function HomePage() {
                   About MIMAG Technologies
                 </span>
                 <h2 className="text-2xl sm:text-4xl font-light text-[#1c1a18] tracking-tight mb-4">
-                  Enterprise Technology <span className="font-bold">Advisory & Architecture</span>
+                  Let&apos;s Build What Your <span className="font-bold">Business Needs Next.</span>
                 </h2>
                 <p className="text-[15.5px] text-[#5c5449] font-light leading-relaxed mb-4">
-                  MIMAG Technologies is an independent enterprise technology consultancy providing cloud modernization, applied AI solutions, zero-trust cybersecurity, and executive digital transformation. We replace bloated legacy consultancy pyramids with small, senior practitioner pods that deliver audited outcomes.
+                  MIMAG Technologies partners with businesses to turn technology requirements into scalable digital solutions. Whether you are modernizing an existing system, launching a new digital product, or looking for strategic technology guidance, our team can help you move from requirement to execution.
                 </p>
               </div>
 
               <div className="grid grid-cols-2 gap-4 border-t border-b border-[#e5dccf] py-5 text-[14px]">
                 <div className="flex items-center gap-2.5 font-semibold text-[#2d2923]">
                   <CheckCircle className="h-4.5 w-4.5 text-[#86bc25]" />
-                  <span>Senior Practitioners Only</span>
+                  <span>Business-Led Technology</span>
                 </div>
                 <div className="flex items-center gap-2.5 font-semibold text-[#2d2923]">
                   <CheckCircle className="h-4.5 w-4.5 text-[#86bc25]" />
-                  <span>100% Vendor Agnostic</span>
+                  <span>Strategy to Execution</span>
                 </div>
                 <div className="flex items-center gap-2.5 font-semibold text-[#2d2923]">
                   <CheckCircle className="h-4.5 w-4.5 text-[#86bc25]" />
-                  <span>Audited Financial SLAs</span>
+                  <span>Scalable Digital Architecture</span>
                 </div>
                 <div className="flex items-center gap-2.5 font-semibold text-[#2d2923]">
                   <CheckCircle className="h-4.5 w-4.5 text-[#86bc25]" />
-                  <span>Strict NDA Compliance</span>
+                  <span>Dedicated Technology Support</span>
                 </div>
+              </div>
+
+              <div>
+                <Link
+                  href="/contact"
+                  className="inline-flex items-center gap-2 text-[13px] font-extrabold uppercase tracking-wider text-[#5e8817] hover:text-black transition-colors"
+                >
+                  <span>Start a Conversation</span>
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
               </div>
 
               <div className="flex flex-wrap items-center gap-6 pt-1 text-[14px] text-[#554e44]">
                 <a
-                  href="mailto:partners@mimag.tech"
+                  href="mailto:info@mimagtech.com"
                   className="inline-flex items-center gap-2 font-bold text-[#5e8817] hover:underline"
                 >
-                  <Mail className="h-4.5 w-4.5 text-[#1c1a18]" /> partners@mimag.tech
+                  <Mail className="h-4.5 w-4.5 text-[#1c1a18]" /> info@mimagtech.com
                 </a>
-                <span className="flex items-center gap-2 font-bold text-[#1c1a18]">
-                  <Phone className="h-4.5 w-4.5 text-[#5e8817]" /> +1 (212) 555–0117
-                </span>
+                <a
+                  href="tel:+917410720297"
+                  className="flex items-center gap-2 font-bold text-[#1c1a18] hover:text-[#5e8817] transition-colors"
+                >
+                  <Phone className="h-4.5 w-4.5 text-[#5e8817]" /> +91-7410720297
+                </a>
                 <span className="flex items-center gap-2 font-medium">
-                  <Clock className="h-4.5 w-4.5 text-[#86bc25]" /> 24h Partner SLA
+                  <Clock className="h-4.5 w-4.5 text-[#86bc25]" /> Business Consultation Available.
                 </span>
               </div>
             </div>
 
-            {/* Right Side: Executive Contact Form */}
+            {/* Right Side: Consultation Form */}
             <div className="lg:col-span-6">
               <form
                 onSubmit={onSubmit}
@@ -915,10 +939,10 @@ export default function HomePage() {
               >
                 <div className="mb-6 border-b border-[#f0e7db] pb-4">
                   <h3 className="text-2xl font-light text-[#1c1a18] tracking-tight">
-                    Schedule an Executive <span className="font-bold">Partner Briefing</span>
+                    Schedule a <span className="font-bold">Technology Consultation</span>
                   </h3>
                   <p className="text-[13.5px] text-[#6b6257] mt-1 font-normal">
-                    Direct senior partner response within 24 hours under mutual NDA. Zero sales representatives.
+                    Tell us about your business requirement. Our team will review your enquiry and connect with you to discuss the right technology approach.
                   </p>
                 </div>
 
@@ -932,7 +956,7 @@ export default function HomePage() {
                       type="text"
                       value={form.name}
                       onChange={onChange}
-                      placeholder="e.g. Dr. Marcus Vance"
+                      placeholder="e.g. Rahul Sharma"
                       className="w-full bg-[#fcfbfa] border border-[#dad2c3] rounded px-4 py-2.5 text-[14.5px] text-[#1c1a18] font-medium focus:outline-none focus:border-[#86bc25] focus:bg-white transition-colors placeholder:text-[#a0978b]"
                     />
                   </div>
@@ -946,14 +970,28 @@ export default function HomePage() {
                       type="email"
                       value={form.email}
                       onChange={onChange}
-                      placeholder="name@enterprise.com"
+                      placeholder="name@company.com"
                       className="w-full bg-[#fcfbfa] border border-[#dad2c3] rounded px-4 py-2.5 text-[14.5px] text-[#1c1a18] font-medium focus:outline-none focus:border-[#86bc25] focus:bg-white transition-colors placeholder:text-[#a0978b]"
                     />
                   </div>
 
-                  <div className="sm:col-span-2">
+                  <div>
                     <label className="text-[11px] font-extrabold uppercase tracking-[0.15em] text-[#71675b] block mb-1">
-                      Capability of Interest
+                      Company Name
+                    </label>
+                    <input
+                      name="company"
+                      type="text"
+                      value={form.company}
+                      onChange={onChange}
+                      placeholder="Your company name"
+                      className="w-full bg-[#fcfbfa] border border-[#dad2c3] rounded px-4 py-2.5 text-[14.5px] text-[#1c1a18] font-medium focus:outline-none focus:border-[#86bc25] focus:bg-white transition-colors placeholder:text-[#a0978b]"
+                    />
+                  </div>
+
+                  <div>
+                    <label className="text-[11px] font-extrabold uppercase tracking-[0.15em] text-[#71675b] block mb-1">
+                      Area of Interest
                     </label>
                     <select
                       name="interest"
@@ -971,22 +1009,40 @@ export default function HomePage() {
 
                   <div className="sm:col-span-2">
                     <label className="text-[11px] font-extrabold uppercase tracking-[0.15em] text-[#71675b] block mb-1">
-                      Program Scope & Objectives *
+                      Project Requirements *
                     </label>
                     <textarea
                       name="message"
                       value={form.message}
                       onChange={onChange}
                       rows={3}
-                      placeholder="Briefly describe your cloud, AI, or architecture requirements..."
+                      placeholder="Briefly describe your business, technology requirements, objectives or challenges..."
                       className="w-full bg-[#fcfbfa] border border-[#dad2c3] rounded p-3.5 text-[14.5px] text-[#1c1a18] focus:outline-none focus:border-[#86bc25] focus:bg-white transition-colors resize-none placeholder:text-[#a0978b] font-light"
                     />
                   </div>
+
+                  <div className="sm:col-span-2">
+                    <label className="text-[11px] font-extrabold uppercase tracking-[0.15em] text-[#71675b] block mb-1">
+                      Budget / Project Stage <span className="font-normal lowercase text-[#8c8275]">(optional)</span>
+                    </label>
+                    <select
+                      name="stage"
+                      value={form.stage}
+                      onChange={onChange}
+                      className="w-full bg-[#fcfbfa] border border-[#dad2c3] rounded px-4 py-2.5 text-[14.5px] text-[#1c1a18] font-medium focus:outline-none focus:border-[#86bc25] focus:bg-white transition-colors cursor-pointer"
+                    >
+                      {stageOptions.map((opt) => (
+                        <option key={opt} value={opt} className="bg-white text-[#1c1a18]">
+                          {opt}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
                 </div>
 
-                <div className="mt-6 pt-4 border-t border-[#f0e7db] flex items-center justify-between gap-4">
+                <div className="mt-6 pt-4 border-t border-[#f0e7db] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                   <p className="text-[12px] text-[#736a5d] font-medium leading-tight">
-                    Strict confidentiality under mutual NDA.
+                    Your information will be treated with appropriate confidentiality and used only to respond to your enquiry.
                   </p>
 
                   <button

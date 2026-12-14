@@ -28,7 +28,7 @@ export default function Page() {
       toast.success('Thank you. A senior partner will reach out within one business day.');
       setForm({ name: '', email: '', company: '', role: '', interest: 'Cloud Modernization', message: '' });
     } catch {
-      toast.error('Something went wrong. Please email partners@mimag.tech.');
+      toast.error('Something went wrong. Please email info@mimagtech.com.');
     } finally {
       setSubmitting(false);
     }
@@ -74,8 +74,8 @@ export default function Page() {
               <div>
                 <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#85531b] block mb-1">Direct Partner Channel</span>
                 <p className="text-[20px] font-bold text-[#1c1a18] tracking-tight mb-2">General Advisory Inquiries</p>
-                <a href="mailto:partners@mimag.tech" className="inline-flex items-center gap-2 text-[15.5px] font-semibold text-[#5e8817] hover:underline hover:text-black transition-colors">
-                  <Mail className="h-4.5 w-4.5 text-[#1c1a18]" /> partners@mimag.tech
+                <a href="mailto:info@mimagtech.com" className="inline-flex items-center gap-2 text-[15.5px] font-semibold text-[#5e8817] hover:underline hover:text-black transition-colors">
+                  <Mail className="h-4.5 w-4.5 text-[#1c1a18]" /> info@mimagtech.com
                 </a>
                 <p className="mt-1.5 text-[13.5px] text-[#635b51] font-light">Monitored 24/7 by global executive coordinators.</p>
               </div>
@@ -105,7 +105,7 @@ export default function Page() {
                 <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#85531b] block mb-1">Immediate Escalations</span>
                 <p className="text-[18px] font-bold text-[#1c1a18] tracking-tight mb-2">Client Architecture Hotline</p>
                 <div className="flex items-center gap-2.5 text-[16px] font-bold text-[#1c1a18]">
-                  <Phone className="h-4 w-4 text-[#5e8817]" /> +1 (212) 555–0117
+                  <Phone className="h-4 w-4 text-[#5e8817]" /> +91-7410720297
                 </div>
                 <p className="mt-1 text-[13px] text-[#786f64] font-light">Available for active SLA client accounts.</p>
               </div>
