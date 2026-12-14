@@ -95,23 +95,27 @@ export default function IndustrySubPage({ params }) {
                     <RenderIcon name={ind.icon} className="h-5 w-5" />
                   </div>
                   <div>
-                    <h4 className="text-[16px] font-bold text-[#1c1a18]">{ind.shortTitle}</h4>
-                    <span className="text-[11px] font-extrabold uppercase text-[#784813]">Audited Outcomes</span>
+                    <h4 className="text-[15px] font-bold text-[#1c1a18] uppercase tracking-tight">{ind.focusHeader}</h4>
+                    <span className="text-[11px] font-extrabold uppercase text-[#784813] tracking-wider">{ind.focusSubheader}</span>
                   </div>
                 </div>
 
                 <div className="space-y-3">
-                  {ind.metrics.map((m, idx) => (
-                    <div key={idx} className="flex items-center justify-between p-3 bg-white rounded border border-[#e5dccf]">
-                      <span className="text-[12.5px] font-bold text-[#784813] uppercase tracking-wider">{m.label}</span>
-                      <span className="text-xl font-extrabold text-[#1c1a18]">{m.value}</span>
+                  {ind.focusAreas.map((area, idx) => (
+                    <div key={idx} className="p-3.5 bg-white rounded border border-[#e5dccf]">
+                      <span className="text-[12px] font-extrabold text-[#784813] uppercase tracking-wider block">
+                        {area.title}
+                      </span>
+                      <span className="text-[13.5px] font-medium text-[#1c1a18] block mt-0.5 leading-snug">
+                        {area.desc}
+                      </span>
                     </div>
                   ))}
                 </div>
 
                 <div className="pt-2">
-                  <span className="text-[11.5px] text-[#6b6255] italic block">
-                    &bull; Audited field metrics across top tier global accounts.
+                  <span className="text-[12px] text-[#5c5449] italic block leading-relaxed">
+                    {ind.focusNote}
                   </span>
                 </div>
               </div>
@@ -154,10 +158,10 @@ export default function IndustrySubPage({ params }) {
                 Industry Partner Briefing
               </span>
               <h3 className="text-2xl font-light text-[#1c1a18] tracking-tight">
-                Engage our <span className="font-bold">{ind.shortTitle}</span> vertical team
+                Engage our <span className="font-bold">{ind.shortTitle}</span> practice
               </h3>
               <p className="text-[14px] text-[#6b6255] mt-1 font-normal max-w-2xl">
-                Connect directly with our senior industry partners to audit your tech stack and evaluate domain reference models under NDA.
+                {ind.ctaText}
               </p>
             </div>
             <Link

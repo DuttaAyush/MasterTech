@@ -117,7 +117,7 @@ const work = [
     tagline: 'CORE SCHOOL OPERATIONS DIGITIZED',
     description:
       'A centralized ERP platform for managing student records, fee collection, billing, receipts, attendance and administrative workflows from one integrated system.',
-    href: '/our-work',
+    href: '/our-work/school-management-billing-erp',
   },
   {
     kicker: 'HUMAN RESOURCES · BUSINESS SOFTWARE',
@@ -125,7 +125,7 @@ const work = [
     tagline: 'WORKFORCE OPERATIONS CENTRALIZED',
     description:
       'A comprehensive employee management platform covering employee records, attendance, leave management, departments, documentation, workflows and HR reporting.',
-    href: '/our-work',
+    href: '/our-work/employee-management-hrms',
   },
   {
     kicker: 'RETAIL & E-COMMERCE · DIGITAL COMMERCE',
@@ -133,7 +133,7 @@ const work = [
     tagline: 'END-TO-END DIGITAL COMMERCE',
     description:
       'A scalable online commerce platform connecting product management, customer accounts, shopping cart, payments, orders, inventory and business analytics.',
-    href: '/our-work',
+    href: '/our-work/ecommerce-digital-commerce',
   },
   {
     kicker: 'SME & ENTERPRISE · BUSINESS AUTOMATION',
@@ -141,7 +141,7 @@ const work = [
     tagline: 'BUSINESS PROCESSES, CONNECTED',
     description:
       'A tailored ERP solution integrating customer management, sales, purchases, inventory, invoicing, employee workflows and management reporting into a unified platform.',
-    href: '/our-work',
+    href: '/our-work/custom-business-erp',
   },
 ];
 

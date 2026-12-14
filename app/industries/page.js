@@ -9,9 +9,8 @@ import { INDUSTRIES } from '@/lib/industries-data';
 import RenderIcon from '@/components/site/icon-map';
 
 export default function IndustriesPage() {
-  const [showAll, setShowAll] = useState(false);
+  const [showAll, setShowAll] = useState(true);
 
-  // Show 4 industries initially, or all 7 when expanded
   const visibleIndustries = showAll ? INDUSTRIES : INDUSTRIES.slice(0, 4);
 
   return (
@@ -40,7 +39,7 @@ export default function IndustriesPage() {
             </h1>
             <div className="mt-3 border-l-4 border-[#86bc25] pl-4 py-1">
               <p className="text-lg md:text-2xl font-light italic text-[#cbe395] leading-relaxed">
-                &ldquo;Deep vertical domain fluency that moves at the speed of global regulators and critical infrastructure.&rdquo;
+                &ldquo;Technology, consulting and digital solutions tailored to the operational realities of diverse industries and business environments.&rdquo;
               </p>
             </div>
           </div>
@@ -57,10 +56,10 @@ export default function IndustriesPage() {
               Domain Fluency & Expertise
             </span>
             <h2 className="text-2xl sm:text-3xl font-light text-[#1c1a18] tracking-tight mb-3">
-              Sector-Specific Engineering for <span className="font-bold">Regulated & Mission-Critical Verticals</span>
+              Technology &amp; Consulting Built for <span className="font-bold">Real Industry Operations</span>
             </h2>
             <p className="text-[15.5px] text-[#5c5449] font-normal leading-relaxed max-w-4xl">
-              We bring specialized technical solutions tailored to the strict security, compliance, and latency mandates of Tier-1 financial institutions, healthcare networks, defense contractors, logistics providers, and cloud infrastructure operators.
+              We deliver software platforms, workflow automation, digital experiences, and strategic technology consulting tailored to each sector&apos;s operational workflows and business goals.
             </p>
           </div>
 
@@ -101,15 +100,10 @@ export default function IndustriesPage() {
                       </div>
                     </div>
 
-                    <div className="pt-3 sm:pt-4 border-t border-[#f2ece2] flex items-center justify-between">
-                      <div className="flex items-center gap-2 sm:gap-4">
-                        {ind.metrics.slice(0, 1).map((m, idx) => (
-                          <div key={idx} className="text-left">
-                            <span className="block text-xs sm:text-sm font-extrabold text-[#1c1a18]">{m.value}</span>
-                            <span className="text-[9px] sm:text-[10px] text-[#784813] font-bold uppercase truncate max-w-[65px] sm:max-w-none">{m.label}</span>
-                          </div>
-                        ))}
-                      </div>
+                    <div className="pt-3 sm:pt-4 border-t border-[#f2ece2] flex items-center justify-between gap-3">
+                      <span className="text-[10px] sm:text-[11px] text-[#784813] font-extrabold uppercase tracking-wider truncate">
+                        {ind.bottomLabel}
+                      </span>
 
                       <Link
                         href={`/industries/${ind.slug}`}

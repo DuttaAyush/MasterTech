@@ -7,7 +7,7 @@ import PageShell from '@/components/site/page-shell';
 
 export default function Page() {
   const [submitting, setSubmitting] = useState(false);
-  const [form, setForm] = useState({ name: '', email: '', company: '', role: '', interest: 'Cloud Modernization', message: '' });
+  const [form, setForm] = useState({ name: '', email: '', company: '', role: '', interest: 'IT Consulting & Advisory', message: '' });
 
   const onChange = (e) => setForm({ ...form, [e.target.name]: e.target.value });
 
@@ -25,8 +25,8 @@ export default function Page() {
         body: JSON.stringify(form),
       });
       if (!res.ok) throw new Error('Failed');
-      toast.success('Thank you. A senior partner will reach out within one business day.');
-      setForm({ name: '', email: '', company: '', role: '', interest: 'Cloud Modernization', message: '' });
+      toast.success('Thank you. Our team will review your enquiry and connect with you shortly.');
+      setForm({ name: '', email: '', company: '', role: '', interest: 'IT Consulting & Advisory', message: '' });
     } catch {
       toast.error('Something went wrong. Please email info@mimagtech.com.');
     } finally {
@@ -34,7 +34,20 @@ export default function Page() {
     }
   };
 
-  const interests = ['Cloud Modernization', 'AI & Applied Intelligence', 'Cybersecurity & Zero Trust', 'Digital Transformation', 'Data Fabric & Analytics', 'Enterprise Architecture', 'Bespoke Advisory Inquiry'];
+  const interests = [
+    'IT Consulting & Advisory',
+    'Website Development',
+    'Mobile App Development',
+    'Custom Software Development',
+    'ERP Solutions',
+    'CRM Solutions',
+    'IT Infrastructure',
+    'AI & Automation',
+    'Digital Transformation',
+    'Business Consulting',
+    'Branding & Digital Marketing',
+    'Other',
+  ];
 
   return (
     <PageShell>

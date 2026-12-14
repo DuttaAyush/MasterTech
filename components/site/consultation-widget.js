@@ -99,12 +99,12 @@ export default function ConsultationWidget() {
             </Link>
 
             <a
-              href="mailto:partners@mimag.tech?subject=Enterprise%20Consulting%20Inquiry"
+              href="mailto:info@mimagtech.com?subject=Technology%20Consultation%20Inquiry"
               onClick={close}
               className="flex items-center gap-3 p-3 rounded-xl bg-slate-50 dark:bg-zinc-900/90 text-slate-900 dark:text-zinc-100 text-xs sm:text-sm font-medium transition-all hover:bg-[#86bc25]/15 dark:hover:bg-[#86bc25]/20 hover:text-[#86bc25]"
             >
               <Mail className="h-4 w-4 text-[#86bc25] shrink-0" />
-              <span>Email Senior Partners</span>
+              <span>Email Our Team</span>
             </a>
           </div>
         </div>

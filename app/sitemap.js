@@ -1,5 +1,6 @@
 import { SERVICES } from '@/lib/services-data';
 import { INDUSTRIES } from '@/lib/industries-data';
+import { WORK_PROJECTS } from '@/lib/work-data';
 import { BLOGS_DATA } from '@/lib/blogs-data';
 import { REPORTS_DATA } from '@/lib/reports-data';
 
@@ -62,10 +63,19 @@ export default async function sitemap() {
     priority: 0.8,
   }));
 
+  // 6. Dynamic Our Work Project Routes
+  const workPages = WORK_PROJECTS.map((project) => ({
+    url: `${baseUrl}/our-work/${project.slug}`,
+    lastModified: currentDate,
+    changeFrequency: 'monthly',
+    priority: 0.8,
+  }));
+
   return [
     ...staticPages,
     ...servicePages,
     ...industryPages,
+    ...workPages,
     ...blogPages,
     ...reportPages,
   ];
